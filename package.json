@@ -1,0 +1,23 @@
+{
+  "name": "wunderlust-init",
+  "version": "0.1.0",
+  "description": "Add the free Wunderlust MCP server to Claude Code, Cursor and Codex with one command.",
+  "type": "module",
+  "bin": {
+    "wunderlust-init": "bin/wunderlust-init.js"
+  },
+  "files": ["bin", "src"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "model-context-protocol", "claude-code", "cursor", "codex", "design", "wunderlust"],
+  "homepage": "https://wunderlust.xyz/connect?utm_source=github&utm_campaign=guerrilla-init",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wunderlustxyz/init.git"
+  },
+  "license": "MIT"
+}
